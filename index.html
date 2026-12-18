@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Sosial-Ekonomi ASEAN & Indonesia</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="header fade-in">
+    <div>
+      <span class="badge">Proyek Akhir CAK4XBB3 · Visualisasi Data</span>
+      <h1>Dashboard Sosial-Ekonomi ASEAN 2023 & Tren Ekonomi Indonesia</h1>
+      <p>Visualisasi interaktif data populasi, PDB per kapita, harapan hidup 10 negara ASEAN, serta tren pertumbuhan ekonomi Indonesia 2015–2024.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- KPI Cards dengan Count-Up -->
+    <section class="kpi-grid fade-in">
+      <div class="kpi-card">
+        <span class="kpi-label">Total Populasi ASEAN</span>
+        <h2 class="kpi-value"><span class="count-up" data-target="685.9" data-decimals="1">0</span> Juta</h2>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Rata-rata PDB/Kapita</span>
+        <h2 class="kpi-value">$<span class="count-up" data-target="15603" data-decimals="0">0</span></h2>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Rata-rata Harapan Hidup</span>
+        <h2 class="kpi-value"><span class="count-up" data-target="72.3" data-decimals="1">0</span> Thn</h2>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Pertumbuhan Ekonomi RI 2024</span>
+        <h2 class="kpi-value"><span class="count-up" data-target="5.03" data-decimals="2">0</span>%</h2>
+      </div>
+    </section>
+
+    <!-- Filter Interaktif -->
+    <section class="filter-bar fade-in">
+      <label for="regionFilter">Filter Kawasan:</label>
+      <select id="regionFilter">
+        <option value="all">Semua Negara ASEAN</option>
+        <option value="maritim">Asia Tenggara Maritim (Indonesia, PH, MY, SG, BN)</option>
+        <option value="daratan">Asia Tenggara Daratan (TH, VN, MM, KH, LA)</option>
+      </select>
+
+      <label for="sortSelect">Urutkan Bar Chart:</label>
+      <select id="sortSelect">
+        <option value="population">Populasi</option>
+        <option value="gdpPerCapita">PDB per Kapita</option>
+        <option value="lifeExpectancy">Harapan Hidup</option>
+      </select>
+    </section>
+
+    <!-- Grid Chart -->
+    <section class="charts-grid">
+      <div class="chart-card fade-in">
+        <h3>Populasi 10 Negara ASEAN (2023)</h3>
+        <div class="canvas-wrapper"><canvas id="barChart"></canvas></div>
+      </div>
+
+      <div class="chart-card fade-in">
+        <h3>Proporsi Populasi ASEAN</h3>
+        <div class="canvas-wrapper"><canvas id="doughnutChart"></canvas></div>
+      </div>
+
+      <div class="chart-card fade-in">
+        <h3>Tren Pertumbuhan Ekonomi Indonesia 2015–2024 (%)</h3>
+        <div class="canvas-wrapper"><canvas id="lineChart"></canvas></div>
+      </div>
+
+      <div class="chart-card fade-in">
+        <h3>Hubungan PDB per Kapita vs Harapan Hidup</h3>
+        <div class="canvas-wrapper"><canvas id="scatterChart"></canvas></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer fade-in">
+    <p><strong>Sumber Data:</strong> World Bank Open Data (<a href="https://data.worldbank.org" target="_blank">data.worldbank.org</a>) & Badan Pusat Statistik (<a href="https://www.bps.go.id" target="_blank">bps.go.id</a>) — Tahun 2015–2024.</p>
+    <p>Dibuat oleh Kelompok [Nama Kelompok] · Fakultas Informatika, Telkom University</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
