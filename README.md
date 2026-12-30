@@ -28,5 +28,5 @@ Buka `index.html` langsung di browser atau gunakan ekstensi Live Server di VS Co
 - Nama 1 (NIM)
 - Nama 2 (NIM)
 - Nama 3 (NIM)
-- Nama 4 (NIM)
+- Diana Nur Aisyah - 103012300049
 - Imelda - 103012330535
